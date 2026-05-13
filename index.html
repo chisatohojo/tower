@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>テトリミノタワー</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="ui">
+    <h1>テトリミノタワー</h1>
+    <p>← →：移動　/　Z・X：回転</p>
+    <p>Space：落とす　/　R：リセット</p>
+    <p id="score">スコア: 0</p>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <div id="gameover" class="hidden">
+    <div class="panel">
+      <h2>GAME OVER</h2>
+      <p id="finalScoreText">スコア: 0</p>
+      <p>Rキーでリトライ</p>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
